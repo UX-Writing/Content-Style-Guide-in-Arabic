@@ -510,3 +510,33 @@ pre[class~='language-flow']::before {
   font-size: 1.1rem;
   line-height: 1;
 }
+
+/* اسم الدليل أعلى البحث: أصغر من عنوان الصفحة وأوضح من روابط القائمة */
+.book-brand {
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.book-brand a,
+.book-brand a:hover {
+  color: var(--csg-color-title);
+  text-decoration: none;
+}
+
+/* كلمة «القائمة» أسفل أيقونة القائمة في الجوال */
+.book-header label.csg-menu-toggle {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.csg-menu-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--csg-color-title);
+}
