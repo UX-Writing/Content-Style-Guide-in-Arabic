@@ -6,9 +6,10 @@
 
   <h3>{{ partial "docs/title" . }}</h3>
 
-  <label for="toc-control">
+  <label for="toc-control" class="csg-menu-toggle">
     {{ if partial "docs/toc-show" . }}
-    <img src="{{ partial "docs/icon" "toc" }}" class="book-icon" alt="{{ partial "docs/text/i18n" "Table of Contents" }}" />
+    <img src="{{ partial "docs/icon" "toc" }}" class="book-icon" alt="" />
+    <span class="csg-menu-label">المحتوى</span>
     {{ end }}
   </label>
 </div>
