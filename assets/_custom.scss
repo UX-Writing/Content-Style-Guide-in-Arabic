@@ -540,3 +540,9 @@ pre[class~='language-flow']::before {
   font-weight: 600;
   color: var(--csg-color-title);
 }
+
+/* روابط «في هذه الصفحة» على اليسار بوزن عادي حتى لا تبدو عريضة */
+.book-toc a,
+.book-toc-content a {
+  font-weight: 400;
+}
