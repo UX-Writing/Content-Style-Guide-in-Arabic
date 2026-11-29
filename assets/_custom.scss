@@ -487,3 +487,26 @@ pre[class~='language-flow']::before {
   line-height: 1.5;
   color: #404040; /* تباين كافٍ على الخلفية البنفسجية الفاتحة */
 }
+
+/* شارة الجائزة أسفل زر طلب الخدمة */
+.csg-award {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0.75rem 0 0;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--csg-color-accent);
+  border-radius: var(--csg-radius);
+  background: var(--csg-color-blockquote-bg);
+  color: var(--csg-color-title);
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.csg-award-icon {
+  font-size: 1.1rem;
+  line-height: 1;
+}
