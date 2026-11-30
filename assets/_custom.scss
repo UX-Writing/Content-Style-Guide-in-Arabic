@@ -506,6 +506,19 @@ pre[class~='language-flow']::before {
   text-align: center;
 }
 
+a.csg-award,
+a.csg-award:visited {
+  color: var(--csg-color-title);
+  text-decoration: none;
+}
+
+a.csg-award:hover,
+a.csg-award:focus-visible {
+  border-color: var(--csg-color-primary-dark);
+  color: var(--csg-color-primary-dark);
+  text-decoration: underline;
+}
+
 .csg-award-icon {
   font-size: 1.1rem;
   line-height: 1;
