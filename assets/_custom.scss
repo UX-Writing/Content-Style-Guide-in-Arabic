@@ -559,3 +559,24 @@ a.csg-award:focus-visible {
 .book-toc-content a {
   font-weight: 400;
 }
+
+/* شارات «جديد» و«محدّث» بجانب عناصر القائمة */
+.csg-badge {
+  display: inline-block;
+  margin-inline-start: 0.4rem;
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+  color: #ffffff;
+  font-size: 0.65rem;
+  font-weight: 600;
+  line-height: 1.4;
+  vertical-align: middle;
+}
+
+.csg-badge-new {
+  background: var(--csg-color-usage-yes);
+}
+
+.csg-badge-updated {
+  background: var(--csg-color-usage-no);
+}
