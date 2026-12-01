@@ -21,6 +21,6 @@ description = "دليل مفتوح المصدر لكتابة تجربة المس
 
 ## حقوق الملكية
 
-هذا العمل من تنفيذ [منصّة تعلّم كتابة تجربة المستخدم بالعربية](https://uxwritingar.com)  
+هذا العمل من تنفيذ [منصّة كتابة تجربة المستخدم بالعربية](https://uxwritingar.com)  
 
 © 2022–2026 جميع الحقوق محفوظة، مرخَّص بموجب [MIT License](https://github.com/UX-Writing/Content-Style-Guide-in-Arabic/blob/main/LICENSE.md)
