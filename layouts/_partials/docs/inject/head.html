@@ -38,5 +38,5 @@
 {{- with or .PublishDate .Lastmod }}
 <meta name="publish_date" property="og:publish_date" content="{{ .Format "2006-01-02T15:04:05Z07:00" }}">
 {{- end }}
-{{- /* Start loading the main font early (self-hosted, see assets/_fonts.scss) */}}
-<link rel="preload" href="{{ "fonts/ibm-plex-sans-arabic-400-arabic.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+{{- /* Self-hosted font with hashed file names */}}
+{{ partial "csg-fonts.html" . }}

@@ -25,7 +25,15 @@ sudo -u uxwriting -H /home/uxwriting/bin/csg-deploy.sh --force
 
 ## التخزين المؤقت في المتصفح (مرة واحدة)
 
-يحفظ المتصفح ملفات التصميم والخطوط والصور، فلا يعيد تنزيلها في كل زيارة، وتفتح الصفحات أسرع. القواعد في الملف [`deploy/cache-headers.conf`](deploy/cache-headers.conf)، وتُضاف إلى ملف `.htaccess` في مجلد الموقع. سكربت النشر لا يلمس `.htaccess`، فتبقى القواعد كما هي بعد كل نشر.
+يحفظ المتصفح ملفات التصميم والخطوط والصور، فلا يعيد تنزيلها في كل زيارة، وتفتح الصفحات أسرع. القواعد في الملف [`deploy/cache-headers.conf`](deploy/cache-headers.conf):
+
+| الملفات | مدة الحفظ في المتصفح | السبب |
+| --- | --- | --- |
+| الصفحات | يتحقق المتصفح من الخادم في كل زيارة | يظهر أي تعديل في الدليل فور نشره |
+| ملفات التصميم والبرمجة والخطوط وفهرس البحث | سنة | في اسم كل ملف بصمة تتغير مع كل تعديل، فالنسخة الجديدة تُنزَّل فورًا باسم جديد |
+| الصور والأيقونات | يوم، ثم أسبوع يُعرض فيه المحفوظ مع التحقق من التحديث في الخلفية | اسم الصورة لا يتغير عند تعديلها، فتظهر الصورة الجديدة خلال يوم |
+
+وتُضاف إلى ملف `.htaccess` في مجلد الموقع. سكربت النشر لا يلمس `.htaccess`، فتبقى القواعد كما هي بعد كل نشر.
 
 افتح **Tools ← Terminal** في Webmin، والصق الكود التالي واضغط Enter. يحفظ الكود نسخة احتياطية من `.htaccess` أولًا، ويستبدل القواعد إن كانت موجودة من قبل، فيمكن تشغيله أكثر من مرة:
 
@@ -35,10 +43,10 @@ touch .htaccess && cp .htaccess .htaccess.bak-$(date +%F)
 sed -i '/# BEGIN csg-cache/,/# END csg-cache/d' .htaccess
 curl -fsSL https://raw.githubusercontent.com/UX-Writing/Content-Style-Guide-in-Arabic/main/deploy/cache-headers.conf >> .htaccess
 chown uxwriting:uxwriting .htaccess
-curl -sI https://csg.uxwritingar.com/fonts/ibm-plex-sans-arabic-400-arabic.woff2 | grep -i -e '^HTTP' -e cache-control
+curl -sI https://csg.uxwritingar.com/social-share.png | grep -i -e '^HTTP' -e cache-control
 ```
 
-يجب أن يظهر في النهاية `200` ثم سطر `cache-control: public, max-age=31536000, immutable`.
+يجب أن يظهر في النهاية `200` ثم سطر `cache-control: public, max-age=86400, stale-while-revalidate=604800`.
 
 **إذا ظهر خطأ 500 في الموقع** بعد ذلك، فأعد النسخة الاحتياطية فورًا:
 
