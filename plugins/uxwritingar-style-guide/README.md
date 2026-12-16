@@ -12,6 +12,13 @@ The plugin adds one skill, `arabic-ux-writing`. Claude uses it when you ask for 
 - Accessibility: alt text, field labels and links that make sense on their own.
 - The guide's word list and a checklist to run before you hand over copy.
 
+## Commands
+
+- `/review-arabic`: paste Arabic copy after the command. Claude lists each issue with the guide rule it breaks and a suggested rewrite, then gives the full corrected text.
+- `/write-arabic`: describe the element or screen you need, such as an error message for an empty email field. Claude writes the copy, offers alternatives for the main element and explains the rules it followed.
+
+You can also just ask in plain words; the skill works without the commands.
+
 When Claude reviews copy, it names the rule the original text breaks and suggests a replacement. The full guide ships with the skill in `skills/arabic-ux-writing/references/`, so Claude can read any page when a rule needs more detail.
 
 ## Example prompts
@@ -35,5 +42,10 @@ The guide is maintained at [UX-Writing/Content-Style-Guide-in-Arabic](https://gi
 إضافة تساعد Claude على كتابة نصوص الواجهات العربية ومراجعتها حسب [دليل أسلوب كتابة المحتوى بالعربية](https://csg.uxwritingar.com)، وهو دليل مفتوح المصدر.
 
 تضيف الإضافة مهارة واحدة اسمها `arabic-ux-writing`، يستخدمها Claude عندما تطلب كتابة نص لواجهة موقع أو تطبيق أو لوحة تحكم، أو مراجعة نص موجود. تشمل المهارة الصوت والنبرة، والأزرار والعناوين ورسائل الخطأ والتأكيد والنجاح، والأرقام والتواريخ والوقت، وإمكانية الوصول، وقائمة الكلمات، وقائمة فحص قبل التسليم. وعند المراجعة يذكر Claude القاعدة التي خالفها النص ثم يقترح البديل.
+
+وتضيف الإضافة أمرين:
+
+- `/review-arabic`: الصق النص العربي بعد الأمر، فيعرض Claude الملاحظات مع القاعدة التي خالفها كل عنصر والصياغة المقترحة، ثم النص كاملًا بعد التعديل.
+- `/write-arabic`: صف العنصر أو الشاشة التي تحتاجها، فيكتب Claude النص حسب قواعد الدليل، مع بدائل وسبب الاختيار.
 
 صفحات الدليل كاملة موجودة داخل الإضافة، ولا تشغّل الإضافة أي برامج ولا ترسل أي بيانات.
