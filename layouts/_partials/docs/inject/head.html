@@ -1,0 +1,33 @@
+{{- /*
+  Social share tags, added after Hugo's built-in Open Graph tags.
+  The share image comes from params.images in hugo.toml
+  (a page can set its own `images` in front matter).
+*/ -}}
+{{- with partial "_funcs/get-page-images" . }}
+  {{- $img := index . 0 }}
+  {{- $w := $img.Width }}
+  {{- $h := $img.Height }}
+  {{- /* An image from static/ has no size: read it from the file */ -}}
+  {{- if not $w }}
+    {{- $file := path.Join "static" (strings.TrimPrefix site.BaseURL $img.Permalink) }}
+    {{- if fileExists $file }}
+      {{- with images.Config $file }}
+        {{- $w = .Width }}
+        {{- $h = .Height }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+  {{- with $w }}
+<meta property="og:image:width" content="{{ . }}">
+  {{- end }}
+  {{- with $h }}
+<meta property="og:image:height" content="{{ . }}">
+  {{- end }}
+{{- end }}
+{{- with site.Params.imageAlt }}
+<meta property="og:image:alt" content="{{ . }}">
+{{- end }}
+{{ partial "twitter_cards.html" . }}
+{{- with site.Params.imageAlt }}
+<meta name="twitter:image:alt" content="{{ . }}">
+{{- end }}
