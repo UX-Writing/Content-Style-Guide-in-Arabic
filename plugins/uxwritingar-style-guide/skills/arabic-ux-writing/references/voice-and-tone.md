@@ -1,9 +1,8 @@
 ---
 title: "الصوت والنبرة"
-source: https://csg.uxwritingar.com/voice-and-tone/
 ---
 
-<!-- Generated from content/docs/voice-and-tone.md by scripts/sync-plugin-references.sh. Do not edit by hand. -->
+<!-- Generated from the guide page voice-and-tone. Do not edit by hand. -->
 
 # 🗣 الصوت والنبرة
 
@@ -54,7 +53,7 @@ source: https://csg.uxwritingar.com/voice-and-tone/
 
 **للاطلاع على مزيد من التفاصيل**
 
-- [أهمية النبرة والصوت (TONE & VOICE) في كتابة تجربة المستخدم](https://uxwritingar.com/ux-writing/11830/) من UX Writing بالعربية
+- أهمية النبرة والصوت (TONE & VOICE) في كتابة تجربة المستخدم من UX Writing بالعربية
 
 ## ملاءمة السياق العاطفي
 

@@ -1,9 +1,8 @@
 ---
 title: "طُرق الكتابة الفعّالة"
-source: https://csg.uxwritingar.com/actionable-language/
 ---
 
-<!-- Generated from content/docs/actionable-language.md by scripts/sync-plugin-references.sh. Do not edit by hand. -->
+<!-- Generated from the guide page actionable-language. Do not edit by hand. -->
 
 # 🕹 طُرق الكتابة الفعّالة
 
@@ -224,7 +223,7 @@ source: https://csg.uxwritingar.com/actionable-language/
 
 **للاطلاع على مزيد من التفاصيل:**
 
-- [كيفية كتابة زر اتخاذ إجراء بغرض التحول](https://unbounce.com/conversion-rate-optimization/how-to-write-a-call-to-action-that-converts-with-case-sudies)
+- كيفية كتابة زر اتخاذ إجراء بغرض التحول
 
 ### أزرار النصوص المصغّرة
 
@@ -247,7 +246,7 @@ source: https://csg.uxwritingar.com/actionable-language/
 
 **للاطلاع على مزيد من التفاصيل:**
 
-- [منشور جيسون فرايد على X](https://x.com/jasonfried/status/1271886889159622659)
+- منشور جيسون فرايد على X
 
 ## الروابط
 
@@ -257,13 +256,13 @@ source: https://csg.uxwritingar.com/actionable-language/
   <div class="usage usage-yes">
     <h3>صواب</h3>
     <ul>
-      <li>عرض <a href="#">معلومات النشر</a></li>
+      <li>عرض <u>معلومات النشر</u></li>
     </ul>
   </div>
   <div class="usage usage-no">
     <h3>خطأ</h3>
     <ul>
-      <li>هل تريد الاطلاع على معلومات النشر؟ <a href="#">اضغط هنا</a>.</li>
+      <li>هل تريد الاطلاع على معلومات النشر؟ <u>اضغط هنا</u>.</li>
     </ul>
   </div>
 </div>
@@ -276,13 +275,13 @@ source: https://csg.uxwritingar.com/actionable-language/
   <div class="usage usage-yes">
     <h3>صواب</h3>
     <ul>
-      <li>إنشاء <a href="#">قائمة المفضلة</a>.</li>
+      <li>إنشاء <u>قائمة المفضلة</u>.</li>
     </ul>
   </div>
   <div class="usage usage-no">
     <h3>خطأ</h3>
     <ul>
-      <li><a href="#">إنشاء قائمة المفضلة</a>.</li>
+      <li><u>إنشاء قائمة المفضلة</u>.</li>
     </ul>
   </div>
 </div>
@@ -295,15 +294,15 @@ source: https://csg.uxwritingar.com/actionable-language/
   <div class="usage usage-yes">
     <h3>صواب</h3>
     <ul>
-      <li><a href="#">إزالة من القائمة</a></li>
-      <li><a href="#">ليس لديك حساب؟</a></li>
+      <li><u>إزالة من القائمة</u></li>
+      <li><u>ليس لديك حساب؟</u></li>
     </ul>
   </div>
   <div class="usage usage-no">
     <h3>خطأ</h3>
     <ul>
-      <li><a href="#">إزالة من القائمة</a>..</li>
-      <li><a href="#">ليس لديك حساب</a></li>
+      <li><u>إزالة من القائمة</u>..</li>
+      <li><u>ليس لديك حساب</u></li>
     </ul>
   </div>
 </div>
@@ -531,7 +530,7 @@ source: https://csg.uxwritingar.com/actionable-language/
     <div class="usage usage-yes">
       <h3>صواب</h3>
       <ul>
-        <li>ستظهر الاقتراحات الجديدة للمستخدمين هنا. <a href="#">اطلب أول اقتراح</a>.</li>
+        <li>ستظهر الاقتراحات الجديدة للمستخدمين هنا. <u>اطلب أول اقتراح</u>.</li>
       </ul>
     </div>
     <div class="usage usage-no">

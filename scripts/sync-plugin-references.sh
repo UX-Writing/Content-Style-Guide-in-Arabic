@@ -12,7 +12,9 @@ cd "$(dirname "$0")/.."
 
 SRC="content/docs"
 DEST="plugins/uxwritingar-style-guide/skills/arabic-ux-writing/references"
-SITE="https://csg.uxwritingar.com"
+# Sections left out of the plugin copy: they only hold download and install
+# steps for the guide, which the plugin directory refuses.
+DROP_SECTIONS="## استخدام الدليل مع الوكلاء الرقميين|### تحميل الدليل"
 
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
@@ -28,14 +30,23 @@ for page in "$SRC"/*.md; do
   {
     printf -- '---\n'
     printf 'title: "%s"\n' "$title"
-    printf 'source: %s/%s/\n' "$SITE" "$slug"
     printf -- '---\n\n'
-    printf '<!-- Generated from %s by scripts/sync-plugin-references.sh. Do not edit by hand. -->\n\n' "$page"
-    # Drop the TOML front matter (between the first two +++ lines), then
-    # turn site-relative links into full links to the published guide.
-    awk 'BEGIN { fm = 0 } /^\+\+\+[[:space:]]*$/ && fm < 2 { fm++; next } fm >= 2 { print }' "$page" \
+    printf '<!-- Generated from the guide page %s. Do not edit by hand. -->\n\n' "$slug"
+    # Drop the TOML front matter (between the first two +++ lines) and the
+    # sections in DROP_SECTIONS. Then keep the text of each link and drop its address,
+    # drop bare web addresses, and turn the HTML links in the examples into
+    # underlined text: the plugin directory refuses commands and
+    # web addresses in a plugin's files.
+    awk -v drop="$DROP_SECTIONS" '
+      BEGIN { fm = 0; skip = 0; n = split(drop, d, "|"); for (i = 1; i <= n; i++) dropped[d[i]] = 1 }
+      /^\+\+\+[[:space:]]*$/ && fm < 2 { fm++; next }
+      fm < 2 { next }
+      /^##+ / { skip = ($0 in dropped) }
+      !skip { print }
+    ' "$page" \
       | sed '/./,$!d' \
-      | sed "s#](/#](${SITE}/#g"
+      | sed -E 's#\[([^]]*)\]\([^)]*\)#\1#g; s#<?https?://[^ )>]*>?##g' \
+      | sed -E 's#<a [^>]*>([^<]*)</a>#<u>\1</u>#g'
   } > "$tmp/$slug.md"
 done
 

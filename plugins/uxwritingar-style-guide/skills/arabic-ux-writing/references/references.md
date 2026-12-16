@@ -1,17 +1,16 @@
 ---
 title: "المراجع والمصادر"
-source: https://csg.uxwritingar.com/references/
 ---
 
-<!-- Generated from content/docs/references.md by scripts/sync-plugin-references.sh. Do not edit by hand. -->
+<!-- Generated from the guide page references. Do not edit by hand. -->
 
 # 🌠 المراجع والمصادر
 
 يستند هذا الدليل إلى مجموعة من المصادر. ومن المصادر التي تم الرجوع إليها:
 
-- [منصّة كتابة تجربة المستخدم بالعربية](https://uxwritingar.com)
+- منصّة كتابة تجربة المستخدم بالعربية
 
-- [دليل أسلوب كتابة المحتوى على Mailchimp](https://styleguide.mailchimp.com/)
-- [Shopify Polaris](https://polaris.shopify.com/)
-- [إرشادات الكتابة لـ Wire](https://brand.wire.com/text/)
-- [النص المصغر: الدليل الكامل](https://www.microcopybook.com/)
+- دليل أسلوب كتابة المحتوى على Mailchimp
+- Shopify Polaris
+- إرشادات الكتابة لـ Wire
+- النص المصغر: الدليل الكامل

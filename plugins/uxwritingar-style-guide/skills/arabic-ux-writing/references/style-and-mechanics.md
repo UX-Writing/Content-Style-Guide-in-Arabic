@@ -1,9 +1,8 @@
 ---
 title: "الأسلوب وآلية الكتابة"
-source: https://csg.uxwritingar.com/style-and-mechanics/
 ---
 
-<!-- Generated from content/docs/style-and-mechanics.md by scripts/sync-plugin-references.sh. Do not edit by hand. -->
+<!-- Generated from the guide page style-and-mechanics. Do not edit by hand. -->
 
 # ⚙️ الأسلوب وآلية الكتابة
 
@@ -76,7 +75,7 @@ source: https://csg.uxwritingar.com/style-and-mechanics/
 
 نستخدم الحروف والأدوات مثل "هذا" و"هذه" و"من" في أحاديثنا للربط بين الجُمل والكلمات، وينبغي بالضرورة أيضًا إضافتها إلى النص المكتوب ليكون نصًا حواريًا. فعند إزالتها من الكتابة، يبدو النص معقدًا وغير مفهوم. ولكن هذه الإرشادات مرنة أيضًا، ويمكننا حذف تلك الأدوات والحروف عندما يتعلق الأمر بحد الطول.
 
-تنطبق هذه القاعدة على الجُمل الكاملة. أما الأزرار والتسميات فتُحذف منها هذه الأدوات، كما في [النص المصغّر](https://csg.uxwritingar.com/actionable-language/#النص-المصغر-microcopy).
+تنطبق هذه القاعدة على الجُمل الكاملة. أما الأزرار والتسميات فتُحذف منها هذه الأدوات، كما في النص المصغّر.
 
 <div class="usage-container">
   <div class="usage usage-yes">
@@ -267,7 +266,7 @@ source: https://csg.uxwritingar.com/style-and-mechanics/
 
 ### النقود
 
-عند الكتابة عن عملات بالعربية نستخدم الاسم الكامل للعملة، ولا نضع نقطة إلا قبل الكسور العشرية. وفي المبالغ المكونة من خمس خانات أو أكثر نضع فاصلة الآلاف كما في [الأرقام](#الأرقام).
+عند الكتابة عن عملات بالعربية نستخدم الاسم الكامل للعملة، ولا نضع نقطة إلا قبل الكسور العشرية. وفي المبالغ المكونة من خمس خانات أو أكثر نضع فاصلة الآلاف كما في الأرقام.
 
 <div class="usage-container">
   <div class="usage usage-yes">
@@ -413,7 +412,7 @@ source: https://csg.uxwritingar.com/style-and-mechanics/
 
 ### الشَرطة
 
-استخدم الشرطة القصيرة (`–`) للإشارة إلى [نطاق](#النطاقات) دون ترك مسافات.
+استخدم الشرطة القصيرة (`–`) للإشارة إلى نطاق دون ترك مسافات.
 
 <div class="usage-container">
   <div class="usage usage-yes">
