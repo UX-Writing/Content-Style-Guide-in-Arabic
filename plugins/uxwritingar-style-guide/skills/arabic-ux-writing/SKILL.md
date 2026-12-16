@@ -1,11 +1,11 @@
 ---
 name: arabic-ux-writing
-description: Write or review Arabic interface copy (UX writing / microcopy) for websites, mobile apps and dashboards using the open-source Arabic Content Style Guide (csg.uxwritingar.com). Use for Arabic buttons, links, headings, error, confirmation and success messages, empty states, placeholders, helper text, numbers, dates and times, and word choice.
+description: Write or review Arabic interface copy (UX writing / microcopy) for websites, mobile apps and dashboards using the open-source Arabic Content Style Guide. Use for Arabic buttons, links, headings, error, confirmation and success messages, empty states, placeholders, helper text, numbers, dates and times, and word choice.
 ---
 
 # كتابة نصوص الواجهات بالعربية
 
-هذه المهارة ملخّص عملي لـ[دليل أسلوب كتابة المحتوى بالعربية](https://csg.uxwritingar.com) (رخصة MIT). استخدمها عند كتابة أو مراجعة أي نص عربي يظهر في واجهة مستخدم: موقع، تطبيق موبايل، لوحة تحكم، أو واجهة محادثة.
+هذه المهارة ملخّص عملي لدليل أسلوب كتابة المحتوى بالعربية (رخصة MIT). استخدمها عند كتابة أو مراجعة أي نص عربي يظهر في واجهة مستخدم: موقع، تطبيق موبايل، لوحة تحكم، أو واجهة محادثة.
 
 الدليل الكامل هو المرجع الأول عند أي شك. صفحاته موجودة مع هذه المهارة في مجلد `references/`، فاقرأ الصفحة التي تخص سؤالك:
 
@@ -18,11 +18,6 @@ description: Write or review Arabic interface copy (UX writing / microcopy) for 
 | [references/accessibility.md](references/accessibility.md) | النص البديل وتسميات الحقول وكتابة محتوى يصل إليه الجميع |
 | [references/word-list.md](references/word-list.md) | الكلمات المعتمدة وبدائلها |
 | [references/references.md](references/references.md) | المصادر التي بُني عليها الدليل |
-
-والنسخة المنشورة على الإنترنت:
-
-- فهرس الدليل للوكلاء: https://csg.uxwritingar.com/llms.txt
-- الدليل كاملًا في ملف واحد: https://csg.uxwritingar.com/llms-full.txt
 
 الأمثلة في الدليل مبنية على منتج تخيلي اسمه Foreword لتبادل اقتراحات الكتب. طبّق القاعدة على منتجك، ولا تنسخ المثال حرفيًا.
 

@@ -14,12 +14,6 @@ The plugin adds one skill, `arabic-ux-writing`. Claude uses it when you ask for 
 
 When Claude reviews copy, it names the rule the original text breaks and suggests a replacement. The full guide ships with the skill in `skills/arabic-ux-writing/references/`, so Claude can read any page when a rule needs more detail.
 
-## Install in Claude Code
-
-```text
-/plugin install uxwritingar-style-guide --marketplace UX-Writing/Content-Style-Guide-in-Arabic
-```
-
 ## Example prompts
 
 - "اكتب رسالة خطأ عربية لحقل البريد الإلكتروني عندما يكون فارغًا."

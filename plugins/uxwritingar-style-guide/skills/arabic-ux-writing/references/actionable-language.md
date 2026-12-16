@@ -1,9 +1,8 @@
 ---
 title: "طُرق الكتابة الفعّالة"
-source: https://csg.uxwritingar.com/actionable-language/
 ---
 
-<!-- Generated from content/docs/actionable-language.md by scripts/sync-plugin-references.sh. Do not edit by hand. -->
+<!-- Generated from the guide page actionable-language. Do not edit by hand. -->
 
 # 🕹 طُرق الكتابة الفعّالة
 
@@ -224,7 +223,7 @@ source: https://csg.uxwritingar.com/actionable-language/
 
 **للاطلاع على مزيد من التفاصيل:**
 
-- [كيفية كتابة زر اتخاذ إجراء بغرض التحول](https://unbounce.com/conversion-rate-optimization/how-to-write-a-call-to-action-that-converts-with-case-sudies)
+- كيفية كتابة زر اتخاذ إجراء بغرض التحول
 
 ### أزرار النصوص المصغّرة
 
@@ -247,7 +246,7 @@ source: https://csg.uxwritingar.com/actionable-language/
 
 **للاطلاع على مزيد من التفاصيل:**
 
-- [منشور جيسون فرايد على X](https://x.com/jasonfried/status/1271886889159622659)
+- منشور جيسون فرايد على X
 
 ## الروابط
 

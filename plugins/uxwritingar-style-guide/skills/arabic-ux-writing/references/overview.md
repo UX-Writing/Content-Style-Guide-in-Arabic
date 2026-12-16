@@ -1,9 +1,8 @@
 ---
 title: "نظرة عامة"
-source: https://csg.uxwritingar.com/overview/
 ---
 
-<!-- Generated from content/docs/overview.md by scripts/sync-plugin-references.sh. Do not edit by hand. -->
+<!-- Generated from the guide page overview. Do not edit by hand. -->
 
 # 👀 نظرة عامة
 
@@ -11,9 +10,9 @@ source: https://csg.uxwritingar.com/overview/
 
 - إرشادات مفيدة وشبه شاملة لكتابة تجربة مستخدم قوية وكتابة الإعلانات.
 - أمثلة واقعية يمكنك استخدامها كنقطة بداية واستبدالها بأمثلة خاصة بمشروعك سواء كان موقعًا إلكترونيًا أو تطبيق موبايل.
-- استخدمنا [Hugo](https://gohugo.io/) مع قالب [Hugo Book](https://github.com/alex-shpak/hugo-book) لتحويل الوثائق بنظام (ماركداون) إلى موقع ثابت بسيط ومفيد (الذي تستخدمه حاليًا) يمكن بناؤه وتطويره ونشره على أي خادم أو منصة استضافة حسب اختيارك.
+- استخدمنا Hugo مع قالب Hugo Book لتحويل الوثائق بنظام (ماركداون) إلى موقع ثابت بسيط ومفيد (الذي تستخدمه حاليًا) يمكن بناؤه وتطويره ونشره على أي خادم أو منصة استضافة حسب اختيارك.
 
-استخدم دليل أسلوب كتابة المحتوى بالعربية كمرجع خاص لكتابة تجربة المستخدم في واجهات الاستخدام (UI) المختلفة وكتابة الإعلانات أو [احصل على الكود المصدري للدليل من GitHub](https://github.com/UX-Writing/Content-Style-Guide-in-Arabic/).
+استخدم دليل أسلوب كتابة المحتوى بالعربية كمرجع خاص لكتابة تجربة المستخدم في واجهات الاستخدام (UI) المختلفة وكتابة الإعلانات أو احصل على الكود المصدري للدليل من GitHub.
 
 ## أسباب استخدام دليل أسلوب كتابة المحتوى بالعربية
 
@@ -37,51 +36,16 @@ source: https://csg.uxwritingar.com/overview/
 
 ### استخدام الإرشادات كما هي
 
-يمكنك استخدام الإرشادات الواردة في هذا الدليل كما هي كمرجع لمشروعك الخاص. وفي حالة وجود خطأ ما أو الرغبة في إضافة نقطة أخرى [يُرجى إبلاغنا بذلك](mailto:info@uxwritingar.com) أو أرسل [PR on GitHub](https://github.com/UX-Writing/Content-Style-Guide-in-Arabic/).
+يمكنك استخدام الإرشادات الواردة في هذا الدليل كما هي كمرجع لمشروعك الخاص. وفي حالة وجود خطأ ما أو الرغبة في إضافة نقطة أخرى يُرجى إبلاغنا بذلك أو أرسل PR on GitHub.
 
 ### استخدام دليل أسلوب كتابة المحتوى لمشروعك الخاص
 
-يتوفّر دليل أسلوب كتابة المحتوى بالعربية بالإضافة إلى جميع الإرشادات بنظام (ماركداون) ومنشئ الموقع الثابت على [ GitHub](https://github.com/UX-Writing/Content-Style-Guide-in-Arabic/).
+يتوفّر دليل أسلوب كتابة المحتوى بالعربية بالإضافة إلى جميع الإرشادات بنظام (ماركداون) ومنشئ الموقع الثابت على  GitHub.
 
 ### ✅ بناء دليل خاص بمشروعك
 
-يمكنك مراسلتنا في حال رغبتك في بناء دليل أسلوب كتابة المحتوى لمشروعك أو مؤسسة تعمل بها وغير ذلك [اتصل بنا](https://uxwritingar.com/contact-us).
-
-### تحميل الدليل
-
-يمكنك تحميل الدليل كاملًا مجانًا في ملف نصي واحد بصيغة Markdown: [llms-full.txt](https://csg.uxwritingar.com/llms-full.txt). كما تتوفر كل صفحة بصيغة Markdown بإضافة `index.md` إلى رابطها، مثل [actionable-language/index.md](https://csg.uxwritingar.com/actionable-language/index.md).
-
-ولتصلك أخبار التحديثات الجديدة، [اشترك في النشرة البريدية](https://uxwritingar.com/newsletter/).
-
-## استخدام الدليل مع الوكلاء الرقميين
-
-صُمّم الدليل ليعتمد عليه الوكلاء الرقميون (AI Agents) وأدوات الذكاء الاصطناعي عند كتابة نصوص الواجهات بالعربية، فيكتبون أزرارًا ورسائل خطأ وحالات فارغة تتبع قواعده وقائمة كلماته.
-
-| الملف | متى تستخدمه |
-| --- | --- |
-| [llms.txt](https://csg.uxwritingar.com/llms.txt) | فهرس الدليل حسب معيار [llms.txt](https://llmstxt.org)، تقرؤه أدوات الذكاء الاصطناعي لتعرف محتوى الموقع |
-| [llms-full.txt](https://csg.uxwritingar.com/llms-full.txt) | الدليل كاملًا في ملف واحد، لإضافته إلى سياق أي نموذج |
-| [SKILL.md](https://csg.uxwritingar.com/skills/arabic-ux-writing/SKILL.md) | مهارة (Agent Skill) تلخّص قواعد الدليل مع قائمة فحص قبل التسليم |
-
-طرق الاستخدام:
-
-- **Claude Code:** ثبّت إضافة الدليل بالأمرين التاليين، وستصلك تحديثاته تلقائيًا:
-
-  ```text
-  /plugin marketplace add UX-Writing/Content-Style-Guide-in-Arabic
-  /plugin install uxwritingar-style-guide@uxwritingar
-  ```
-
-- **Claude.ai:** اضغط مجلد [`arabic-ux-writing`](https://github.com/UX-Writing/Content-Style-Guide-in-Arabic/tree/main/plugins/uxwritingar-style-guide/skills/arabic-ux-writing) بصيغة zip وارفعه من الإعدادات في قسم Skills.
-- **Cursor وCopilot وChatGPT وغيرها:** أضف رابط `https://csg.uxwritingar.com/llms-full.txt` أو محتوى `SKILL.md` إلى تعليمات المشروع.
-
-مثال لطلب تكتبه للوكيل:
-
-```text
-اكتب نصوص شاشة تسجيل الدخول بالعربية، وطبّق قواعد دليل أسلوب كتابة المحتوى:
-https://csg.uxwritingar.com/llms-full.txt
-```
+يمكنك مراسلتنا في حال رغبتك في بناء دليل أسلوب كتابة المحتوى لمشروعك أو مؤسسة تعمل بها وغير ذلك اتصل بنا.
 
 ## هل يمكن نسخ/لصق محتوى الدليل بالكامل؟
 
-نعم بالطبع يمكنك ذلك. يتضمن هذا الدليل [ترخيص MIT](https://github.com/UX-Writing/Content-Style-Guide-in-Arabic/blob/main/LICENSE.md) وهو مخصص لإعادة استخدامه ليناسب أعمالك التجارية المختلفة. في حالة استخدام هذا الدليل لعمل دليل خاص بمشروعك، يُرجى [مشاركة الرابط معنا](mailto:info@uxwritingar.com) للاطلاع على الأفكار والتحسينات الأخرى.
+نعم بالطبع يمكنك ذلك. يتضمن هذا الدليل ترخيص MIT وهو مخصص لإعادة استخدامه ليناسب أعمالك التجارية المختلفة. في حالة استخدام هذا الدليل لعمل دليل خاص بمشروعك، يُرجى مشاركة الرابط معنا للاطلاع على الأفكار والتحسينات الأخرى.

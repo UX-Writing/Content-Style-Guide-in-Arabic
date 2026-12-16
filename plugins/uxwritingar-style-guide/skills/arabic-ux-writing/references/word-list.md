@@ -1,9 +1,8 @@
 ---
 title: "قوائم الكلمات"
-source: https://csg.uxwritingar.com/word-list/
 ---
 
-<!-- Generated from content/docs/word-list.md by scripts/sync-plugin-references.sh. Do not edit by hand. -->
+<!-- Generated from the guide page word-list. Do not edit by hand. -->
 
 # ✅ قوائم الكلمات
 
