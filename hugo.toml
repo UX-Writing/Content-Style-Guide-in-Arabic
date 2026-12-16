@@ -70,7 +70,9 @@ disableKinds = ['taxonomy', 'term']
 
 [params]
   description = 'دليل أسلوب كتابة المحتوى للمواقع الإلكترونية وتطبيقات الموبايل ولوحات التحكم'
-  images = ['banner.jpg']
+  # Default image shown when a page is shared on social networks (1080x564)
+  images = ['social-share.png']
+  imageAlt = 'دليل أسلوب كتابة المحتوى من UX بالعربية'
 
   BookSection = 'docs'
   BookTheme = 'csg'  # theme-csg in assets/_custom.scss, colors from uxwritingar.com
