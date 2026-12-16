@@ -70,14 +70,14 @@ weight = 10
 
 طرق الاستخدام:
 
-- **Claude Code:** ثبّت إضافة الدليل بالأمرين التاليين، وستصلك تحديثاته تلقائيًا:
+- **Claude:** الدليل متاح إضافةً (Plugin) في [دليل إضافات Claude](https://claude.ai/customize/plugins/id/dd50e189-4a8c-4582-aa6b-b05c7b2a5e70%40anthropic-plugin-directory)، وتعمل في تطبيقات Claude وCowork وClaude Code. افتح صفحة الإضافة وأضفها إلى حسابك، وستصلك تحديثات الدليل تلقائيًا.
+- **Claude Code من سطر الأوامر:** ثبّت الإضافة بالأمرين التاليين:
 
   ```text
   /plugin marketplace add UX-Writing/Content-Style-Guide-in-Arabic
   /plugin install uxwritingar-style-guide@uxwritingar
   ```
 
-- **Claude.ai:** اضغط مجلد [`arabic-ux-writing`](https://github.com/UX-Writing/Content-Style-Guide-in-Arabic/tree/main/plugins/uxwritingar-style-guide/skills/arabic-ux-writing) بصيغة zip وارفعه من الإعدادات في قسم Skills.
 - **Cursor وCopilot وChatGPT وغيرها:** أضف رابط `https://csg.uxwritingar.com/llms-full.txt` أو محتوى `SKILL.md` إلى تعليمات المشروع.
 
 مثال لطلب تكتبه للوكيل:
