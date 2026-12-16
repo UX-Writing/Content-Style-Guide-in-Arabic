@@ -1,0 +1,2 @@
+{{- /* The home page shows the guide's name only; other pages show "Page • Guide" */ -}}
+{{- if .IsHome }}{{ .Site.Title }}{{ else }}{{ with partial "docs/title" . }}{{ . }} • {{ end }}{{ .Site.Title }}{{ end -}}

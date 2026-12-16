@@ -8,7 +8,7 @@
 
 ## صفحات الدليل
 {{ range partial "llms/pages.html" . }}
-- [{{ .Title }}]({{ (.OutputFormats.Get "markdown").Permalink }}): {{ .Description }}
+- [{{ .LinkTitle }}]({{ (.OutputFormats.Get "markdown").Permalink }}): {{ .Description }}
 {{- end }}
 
 ## مهارة جاهزة للوكلاء
