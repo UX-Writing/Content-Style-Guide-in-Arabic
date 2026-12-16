@@ -23,6 +23,30 @@ sudo -u uxwriting -H /home/uxwriting/bin/csg-deploy.sh --force
 
 إذا ظهر في النهاية سطر يبدأ بالتاريخ ثم كلمة `deployed`، فقد اكتمل الإعداد ونُشرت آخر نسخة.
 
+## التخزين المؤقت في المتصفح (مرة واحدة)
+
+يحفظ المتصفح ملفات التصميم والخطوط والصور، فلا يعيد تنزيلها في كل زيارة، وتفتح الصفحات أسرع. القواعد في الملف [`deploy/cache-headers.conf`](deploy/cache-headers.conf)، وتُضاف إلى ملف `.htaccess` في مجلد الموقع. سكربت النشر لا يلمس `.htaccess`، فتبقى القواعد كما هي بعد كل نشر.
+
+افتح **Tools ← Terminal** في Webmin، والصق الكود التالي واضغط Enter. يحفظ الكود نسخة احتياطية من `.htaccess` أولًا، ويستبدل القواعد إن كانت موجودة من قبل، فيمكن تشغيله أكثر من مرة:
+
+```bash
+cd /home/uxwriting/domains/csg.uxwritingar.com/public_html/public
+touch .htaccess && cp .htaccess .htaccess.bak-$(date +%F)
+sed -i '/# BEGIN csg-cache/,/# END csg-cache/d' .htaccess
+curl -fsSL https://raw.githubusercontent.com/UX-Writing/Content-Style-Guide-in-Arabic/main/deploy/cache-headers.conf >> .htaccess
+chown uxwriting:uxwriting .htaccess
+curl -sI https://csg.uxwritingar.com/fonts/ibm-plex-sans-arabic-400-arabic.woff2 | grep -i -e '^HTTP' -e cache-control
+```
+
+يجب أن يظهر في النهاية `200` ثم سطر `cache-control: public, max-age=31536000, immutable`.
+
+**إذا ظهر خطأ 500 في الموقع** بعد ذلك، فأعد النسخة الاحتياطية فورًا:
+
+```bash
+cd /home/uxwriting/domains/csg.uxwritingar.com/public_html/public
+sed -i '/# BEGIN csg-cache/,/# END csg-cache/d' .htaccess
+```
+
 ## متابعة النشر
 
 - **في GitHub:** افتح تبويب **Actions ← Deploy**. العلامة ✅ تعني أن الموقع بُني ووُضع في الفرع `site`.
