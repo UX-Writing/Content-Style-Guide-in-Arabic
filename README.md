@@ -74,21 +74,21 @@ weight = 80
 
 طرق الاستخدام:
 
-- **Claude Code:** ثبّت الإضافة بالأمرين التاليين:
+- **Claude:** أضف الإضافة من [دليل إضافات Claude](https://claude.ai/customize/plugins/id/dd50e189-4a8c-4582-aa6b-b05c7b2a5e70%40anthropic-plugin-directory)، وتعمل في تطبيقات Claude وCowork وClaude Code.
+- **Claude Code من سطر الأوامر:** ثبّت الإضافة بالأمرين التاليين:
 
   ```text
   /plugin marketplace add UX-Writing/Content-Style-Guide-in-Arabic
   /plugin install uxwritingar-style-guide@uxwritingar
   ```
 
-- **Claude.ai:** اضغط مجلد `plugins/uxwritingar-style-guide/skills/arabic-ux-writing` بصيغة zip وارفعه من الإعدادات في قسم Skills.
 - **أي وكيل أو محرر آخر (Cursor، Copilot، ChatGPT):** أضف رابط `llms-full.txt` أو محتوى `SKILL.md` إلى تعليمات المشروع.
 
 تُبنى ملفات `llms.txt` ونسخ Markdown تلقائيًا من صفحات الدليل مع كل نشر. أما `SKILL.md` فملخّص مكتوب يدويًا، لذلك حدّثه عند إضافة قاعدة جديدة إلى الدليل.
 
 ### إضافة Claude (Plugin)
 
-مجلد `plugins/uxwritingar-style-guide` إضافة Claude جاهزة للتقديم إلى دليل الإضافات، وفيه:
+مجلد `plugins/uxwritingar-style-guide` إضافة Claude [منشورة في دليل الإضافات](https://claude.ai/customize/plugins/id/dd50e189-4a8c-4582-aa6b-b05c7b2a5e70%40anthropic-plugin-directory)، وكل دمج في `main` يصل إليها تلقائيًا بعد الفحص. وفي المجلد:
 
 - `.claude-plugin/plugin.json`: بيانات الإضافة. ارفع رقم `version` مع كل تحديث للمهارة أو الدليل.
 - `skills/arabic-ux-writing/SKILL.md`: المهارة المكتوبة يدويًا.
