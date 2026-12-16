@@ -35,3 +35,6 @@ jobs:
             echo "::error::Use class= instead of className= in Markdown content (see CONTRIBUTING.md)."
             exit 1
           fi
+
+      - name: Check the Claude plugin's copy of the guide is up to date
+        run: ./scripts/sync-plugin-references.sh --check

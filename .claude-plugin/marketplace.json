@@ -1,0 +1,16 @@
+{
+  "name": "uxwritingar",
+  "owner": {
+    "name": "UX Writing Arabic"
+  },
+  "metadata": {
+    "description": "Plugins from the open-source Arabic Content Style Guide (csg.uxwritingar.com)."
+  },
+  "plugins": [
+    {
+      "name": "uxwritingar-style-guide",
+      "source": "./plugins/uxwritingar-style-guide",
+      "description": "Write and review Arabic interface copy with the Arabic Content Style Guide."
+    }
+  ]
+}

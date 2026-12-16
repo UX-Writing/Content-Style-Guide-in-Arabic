@@ -7,7 +7,19 @@ description: Write or review Arabic interface copy (UX writing / microcopy) for 
 
 هذه المهارة ملخّص عملي لـ[دليل أسلوب كتابة المحتوى بالعربية](https://csg.uxwritingar.com) (رخصة MIT). استخدمها عند كتابة أو مراجعة أي نص عربي يظهر في واجهة مستخدم: موقع، تطبيق موبايل، لوحة تحكم، أو واجهة محادثة.
 
-الدليل الكامل هو المرجع الأول عند أي شك:
+الدليل الكامل هو المرجع الأول عند أي شك. صفحاته موجودة مع هذه المهارة في مجلد `references/`، فاقرأ الصفحة التي تخص سؤالك:
+
+| الملف | متى تقرؤه |
+| --- | --- |
+| [references/overview.md](references/overview.md) | نظرة عامة على الدليل وطريقة استخدامه |
+| [references/voice-and-tone.md](references/voice-and-tone.md) | اختيار النبرة في المواقف الإيجابية والمحايدة والسلبية |
+| [references/actionable-language.md](references/actionable-language.md) | الأزرار والروابط والعناوين ورسائل الخطأ والتأكيد والنجاح والحالات الفارغة والنصوص المؤقتة |
+| [references/style-and-mechanics.md](references/style-and-mechanics.md) | الأرقام والتواريخ والوقت والعملات والوحدات وعلامات الترقيم واللغة الشاملة |
+| [references/accessibility.md](references/accessibility.md) | النص البديل وتسميات الحقول وكتابة محتوى يصل إليه الجميع |
+| [references/word-list.md](references/word-list.md) | الكلمات المعتمدة وبدائلها |
+| [references/references.md](references/references.md) | المصادر التي بُني عليها الدليل |
+
+والنسخة المنشورة على الإنترنت:
 
 - فهرس الدليل للوكلاء: https://csg.uxwritingar.com/llms.txt
 - الدليل كاملًا في ملف واحد: https://csg.uxwritingar.com/llms-full.txt
