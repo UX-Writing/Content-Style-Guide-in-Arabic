@@ -47,13 +47,13 @@ disableKinds = ['taxonomy', 'term']
   home = ['html', 'rss', 'markdown', 'llms', 'llmsfull']
   page = ['html', 'markdown']
 
-# Publish the agent skill in skills/ at /skills/ on the site
+# Publish the plugin's agent skill at /skills/ on the site
 [module]
   [[module.mounts]]
     source = 'static'
     target = 'static'
   [[module.mounts]]
-    source = 'skills'
+    source = 'plugins/uxwritingar-style-guide/skills'
     target = 'static/skills'
 
 [frontmatter]

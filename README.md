@@ -70,15 +70,31 @@ weight = 80
 | [llms.txt](https://csg.uxwritingar.com/llms.txt) | فهرس الدليل للوكلاء حسب معيار [llms.txt](https://llmstxt.org) |
 | [llms-full.txt](https://csg.uxwritingar.com/llms-full.txt) | الدليل كاملًا في ملف واحد، لإضافته إلى سياق أي نموذج |
 | `/<الصفحة>/index.md` | كل صفحة بصيغة Markdown، مثل [actionable-language/index.md](https://csg.uxwritingar.com/actionable-language/index.md) |
-| [skills/arabic-ux-writing/SKILL.md](skills/arabic-ux-writing/SKILL.md) | مهارة (Agent Skill) تلخّص قواعد الدليل مع قائمة فحص |
+| [plugins/uxwritingar-style-guide/skills/arabic-ux-writing/SKILL.md](plugins/uxwritingar-style-guide/skills/arabic-ux-writing/SKILL.md) | مهارة (Agent Skill) تلخّص قواعد الدليل مع قائمة فحص، ضمن إضافة Claude في [plugins/uxwritingar-style-guide](plugins/uxwritingar-style-guide) |
 
 طرق الاستخدام:
 
-- **Claude Code:** انسخ مجلد `skills/arabic-ux-writing` إلى `.claude/skills/` في مشروعك.
-- **Claude.ai:** اضغط مجلد `arabic-ux-writing` بصيغة zip وارفعه من الإعدادات في قسم Skills.
+- **Claude Code:** ثبّت الإضافة بالأمرين التاليين:
+
+  ```text
+  /plugin marketplace add UX-Writing/Content-Style-Guide-in-Arabic
+  /plugin install uxwritingar-style-guide@uxwritingar
+  ```
+
+- **Claude.ai:** اضغط مجلد `plugins/uxwritingar-style-guide/skills/arabic-ux-writing` بصيغة zip وارفعه من الإعدادات في قسم Skills.
 - **أي وكيل أو محرر آخر (Cursor، Copilot، ChatGPT):** أضف رابط `llms-full.txt` أو محتوى `SKILL.md` إلى تعليمات المشروع.
 
 تُبنى ملفات `llms.txt` ونسخ Markdown تلقائيًا من صفحات الدليل مع كل نشر. أما `SKILL.md` فملخّص مكتوب يدويًا، لذلك حدّثه عند إضافة قاعدة جديدة إلى الدليل.
+
+### إضافة Claude (Plugin)
+
+مجلد `plugins/uxwritingar-style-guide` إضافة Claude جاهزة للتقديم إلى دليل الإضافات، وفيه:
+
+- `.claude-plugin/plugin.json`: بيانات الإضافة. ارفع رقم `version` مع كل تحديث للمهارة أو الدليل.
+- `skills/arabic-ux-writing/SKILL.md`: المهارة المكتوبة يدويًا.
+- `skills/arabic-ux-writing/references/`: نسخة من صفحات `content/docs/` تُولَّد بالأمر `./scripts/sync-plugin-references.sh`. شغّله بعد تعديل أي صفحة، لأن فحص البناء يتوقف إذا لم تتطابق النسختان.
+
+أما `.claude-plugin/marketplace.json` في جذر المستودع فيتيح تثبيت الإضافة مباشرة في Claude Code.
 
 ## النشر
 

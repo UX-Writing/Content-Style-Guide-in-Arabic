@@ -97,7 +97,15 @@ weight = 80
 
 ### مهارة الوكلاء الرقميين
 
-يلخّص الملف [`skills/arabic-ux-writing/SKILL.md`](../skills/arabic-ux-writing/SKILL.md) قواعد الدليل للوكلاء الرقميين. إذا أضفت قاعدة جديدة أو غيّرت قاعدة أو مصطلحًا في قائمة الكلمات، فحدّث الملف في التعديل نفسه حتى يبقى مطابقًا للدليل.
+يلخّص الملف [`SKILL.md`](../plugins/uxwritingar-style-guide/skills/arabic-ux-writing/SKILL.md) قواعد الدليل للوكلاء الرقميين، وهو جزء من إضافة Claude في `plugins/uxwritingar-style-guide`. إذا أضفت قاعدة جديدة أو غيّرت قاعدة أو مصطلحًا في قائمة الكلمات، فحدّث الملف في التعديل نفسه حتى يبقى مطابقًا للدليل.
+
+وبعد تعديل أي صفحة في `content/docs/`، شغّل الأمر التالي وأضف نتيجته إلى التعديل نفسه، حتى تبقى نسخة الدليل داخل الإضافة مطابقة للموقع:
+
+```bash
+./scripts/sync-plugin-references.sh
+```
+
+يتوقف فحص البناء إذا نسيت هذه الخطوة. وارفع رقم `version` في `plugins/uxwritingar-style-guide/.claude-plugin/plugin.json` حتى يصل التحديث إلى من ثبّت الإضافة.
 
 ## رسائل الـ Commit
 
