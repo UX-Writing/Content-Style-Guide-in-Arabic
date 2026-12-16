@@ -34,7 +34,8 @@ for page in "$SRC"/*.md; do
     printf '<!-- Generated from the guide page %s. Do not edit by hand. -->\n\n' "$slug"
     # Drop the TOML front matter (between the first two +++ lines) and the
     # sections in DROP_SECTIONS. Then keep the text of each link and drop its address,
-    # and drop bare web addresses: the plugin directory refuses commands and
+    # drop bare web addresses, and turn the HTML links in the examples into
+    # underlined text: the plugin directory refuses commands and
     # web addresses in a plugin's files.
     awk -v drop="$DROP_SECTIONS" '
       BEGIN { fm = 0; skip = 0; n = split(drop, d, "|"); for (i = 1; i <= n; i++) dropped[d[i]] = 1 }
@@ -44,7 +45,8 @@ for page in "$SRC"/*.md; do
       !skip { print }
     ' "$page" \
       | sed '/./,$!d' \
-      | sed -E 's#\[([^]]*)\]\([^)]*\)#\1#g; s#<?https?://[^ )>]*>?##g'
+      | sed -E 's#\[([^]]*)\]\([^)]*\)#\1#g; s#<?https?://[^ )>]*>?##g' \
+      | sed -E 's#<a [^>]*>([^<]*)</a>#<u>\1</u>#g'
   } > "$tmp/$slug.md"
 done
 

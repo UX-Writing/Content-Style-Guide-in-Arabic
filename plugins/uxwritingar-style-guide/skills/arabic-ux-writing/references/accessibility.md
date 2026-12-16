@@ -42,14 +42,14 @@ title: "إمكانية الوصول"
   <div class="usage usage-yes">
     <h3>صواب</h3>
     <ul>
-      <li><a href="#">عرض اقتراحات القراءة</a></li>
+      <li><u>عرض اقتراحات القراءة</u></li>
     </ul>
   </div>
   <div class="usage usage-no">
     <h3>خطأ</h3>
     <ul>
-      <li><a href="#">اضغط هنا</a></li>
-      <li><a href="#">المزيد</a></li>
+      <li><u>اضغط هنا</u></li>
+      <li><u>المزيد</u></li>
     </ul>
   </div>
 </div>
