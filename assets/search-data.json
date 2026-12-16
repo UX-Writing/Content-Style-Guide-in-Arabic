@@ -1,0 +1,32 @@
+{{- /*
+  Search index for assets/search.js (overrides the theme's).
+  The theme indexes each page as one long text, so Arabic words inside a
+  page were not found. Here every page is split at its h2/h3 headings that
+  have an id: one entry per section, linked to the section's anchor.
+*/ -}}
+{{- $pages := where .Site.Pages "Kind" "in" (slice "page" "section") -}}
+{{- $pages = where $pages "Params.bookSearchExclude" "!=" true -}}
+{{- $pages = where $pages "Content" "!=" "" -}}
+{{- $entries := slice -}}
+{{- range $pages -}}
+  {{- $page := . -}}
+  {{- $pageTitle := partial "docs/title" $page -}}
+  {{- $html := replaceRE `<h([23]) id=` "\x00<h$1 id=" (string $page.Content) -}}
+  {{- range $i, $part := split $html "\x00" -}}
+    {{- $title := $pageTitle -}}
+    {{- $href := $page.RelPermalink -}}
+    {{- $body := $part -}}
+    {{- if gt $i 0 -}}
+      {{- with findRESubmatch `^<h[23] id="?([^"> ]+)"?[^>]*>([\s\S]*?)</h[23]>` $part 1 -}}
+        {{- $href = printf "%s#%s" $page.RelPermalink (index (index . 0) 1) -}}
+        {{- $title = index (index . 0) 2 | replaceRE `<a class="?anchor[\s\S]*?</a>` "" | plainify | htmlUnescape | strings.TrimSpace -}}
+        {{- $body = strings.TrimPrefix (index (index . 0) 0) $part -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $text := $body | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+    {{- if or $text (gt $i 0) -}}
+      {{- $entries = $entries | append (dict "href" $href "title" $title "page" $pageTitle "content" $text) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $entries | jsonify -}}

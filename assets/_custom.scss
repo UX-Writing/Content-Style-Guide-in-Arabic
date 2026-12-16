@@ -1,6 +1,5 @@
 
-/* استيراد نفس الخط المستخدم في المشروع القديم */
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+/* الخط IBM Plex Sans Arabic مستضاف على الموقع نفسه: انظر assets/_fonts.scss */
 
 /* ألوان وخطوط الدليل مأخوذة من الموقع الأساسي uxwritingar.com */
 :root {
@@ -579,4 +578,23 @@ a.csg-award:focus-visible {
 
 .csg-badge-updated {
   background: var(--csg-color-usage-no);
+}
+
+/* نتائج البحث: عنوان القسم، ثم اسم الصفحة، ثم مقتطف من النص (assets/search.js) */
+.book-search {
+  #book-search-results li {
+    margin-bottom: 0.75rem;
+  }
+
+  #book-search-results small {
+    display: block;
+  }
+
+  .book-search-excerpt {
+    margin: 0.125rem 0 0;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: var(--body-font-color);
+    opacity: 0.75;
+  }
 }
