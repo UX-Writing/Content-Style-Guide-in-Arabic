@@ -31,3 +31,10 @@
 {{- with site.Params.imageAlt }}
 <meta name="twitter:image:alt" content="{{ . }}">
 {{- end }}
+{{- /* Author and publish date, read by LinkedIn and search engines */ -}}
+{{- with or .Params.author site.Params.author }}
+<meta name="author" content="{{ . }}">
+{{- end }}
+{{- with or .PublishDate .Lastmod }}
+<meta name="publish_date" property="og:publish_date" content="{{ .Format "2006-01-02T15:04:05Z07:00" }}">
+{{- end }}

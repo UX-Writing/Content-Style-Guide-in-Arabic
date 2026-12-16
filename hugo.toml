@@ -72,6 +72,8 @@ disableKinds = ['taxonomy', 'term']
   description = 'دليل أسلوب كتابة المحتوى للمواقع الإلكترونية وتطبيقات الموبايل ولوحات التحكم'
   # Default image shown when a page is shared on social networks (1080x564)
   images = ['social-share.png']
+  # Default author for the author meta tag; a page can set its own `author`
+  author = 'فريق UX Writing بالعربية'
   imageAlt = 'دليل أسلوب كتابة المحتوى من UX بالعربية'
 
   BookSection = 'docs'
