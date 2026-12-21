@@ -598,3 +598,18 @@ a.csg-award:focus-visible {
     opacity: 0.75;
   }
 }
+// تثبيت الهيدر في نسخة الموبايل اثناء الاسكرول 
+@media (max-width: 600px) {
+  .book-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    background: var(--body-background);
+    padding: 0.5rem 1rem;
+  }
+  .book-page {
+    padding-top: 4rem;
+  }
+}

@@ -40,3 +40,19 @@
 {{- end }}
 {{- /* Self-hosted font with hashed file names */}}
 {{ partial "csg-fonts.html" . }}
+
+  <!-- قفل قائمة المحتوى في الموبايل أول ما المستخدم يضغط على لينك فيها.
+     بدونه القائمة تفضل مفتوحة وتغطي المحتوى بعد الهيدر الثابت  -->
+     
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var toc = document.getElementById('TableOfContents');
+    if (!toc) return;
+    toc.addEventListener('click', function (e) {
+      if (e.target.closest('a')) {
+        var control = document.getElementById('toc-control');
+        if (control) control.checked = false;
+      }
+    });
+  });
+</script>
