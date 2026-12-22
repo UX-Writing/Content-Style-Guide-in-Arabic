@@ -1,0 +1,5 @@
+{{- if .Store.Get "hasCopyCode" }}
+  {{- with resources.Get "copy-code.js" | resources.Minify }}
+<script>{{ .Content | safeJS }}</script>
+  {{- end }}
+{{- end }}

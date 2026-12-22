@@ -4,7 +4,7 @@ description = "تعرّف على دليل أسلوب كتابة المحتوى �
 author = "كوين كيست"
 translators = "فريق UX Writing بالعربية"
 date = 2020-02-17
-lastmod = 2026-12-16
+lastmod = 2026-12-22
 slug = "overview"
 weight = 10
 
@@ -71,14 +71,21 @@ weight = 10
 طرق الاستخدام:
 
 - **Claude:** الدليل متاح إضافةً (Plugin) في [دليل إضافات Claude](https://claude.ai/customize/plugins/id/dd50e189-4a8c-4582-aa6b-b05c7b2a5e70%40anthropic-plugin-directory)، وتعمل في تطبيقات Claude وCowork وClaude Code. افتح صفحة الإضافة وأضفها إلى حسابك، وستصلك تحديثات الدليل تلقائيًا.
-- **Claude Code من سطر الأوامر:** ثبّت الإضافة بالأمرين التاليين:
+- **Claude Code من سطر الأوامر:** ثبّت الإضافة بالأمرين التاليين، واحدًا بعد الآخر:
 
   ```text
   /plugin marketplace add UX-Writing/Content-Style-Guide-in-Arabic
+  ```
+
+  ```text
   /plugin install uxwritingar-style-guide@uxwritingar
   ```
 
-- **Cursor وCopilot وChatGPT وغيرها:** أضف رابط `https://csg.uxwritingar.com/llms-full.txt` أو محتوى `SKILL.md` إلى تعليمات المشروع.
+- **Cursor وCopilot وChatGPT وغيرها:** أضف محتوى [SKILL.md](/skills/arabic-ux-writing/SKILL.md) أو الرابط التالي إلى تعليمات المشروع:
+
+  ```text
+  https://csg.uxwritingar.com/llms-full.txt
+  ```
 
 مثال لطلب تكتبه للوكيل:
 
