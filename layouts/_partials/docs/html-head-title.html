@@ -1,2 +1,6 @@
-{{- /* The home page shows the guide's name only; other pages show "Page • Guide" */ -}}
-{{- if .IsHome }}{{ .Site.Title }}{{ else }}{{ with partial "docs/title" . }}{{ . }} • {{ end }}{{ .Site.Title }}{{ end -}}
+{{- /*
+  A page with `seoTitle` in its front matter shows that text alone: search
+  engines add the site's name next to it. Other pages show "Page • Guide".
+  The menu and the page heading keep using the page's own title.
+*/ -}}
+{{- if .Params.seoTitle }}{{ .Params.seoTitle }}{{ else if .IsHome }}{{ .Site.Title }}{{ else }}{{ with partial "docs/title" . }}{{ . }} • {{ end }}{{ .Site.Home.Title }}{{ end -}}

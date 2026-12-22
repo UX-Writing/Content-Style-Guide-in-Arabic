@@ -1,0 +1,28 @@
+{{- /*
+  Structured data for search engines (https://schema.org):
+  the home page names the site, other pages show their place under it.
+*/ -}}
+{{- $home := .Site.Home -}}
+{{- $data := dict -}}
+{{- if .IsHome -}}
+  {{- $data = dict
+    "@context" "https://schema.org"
+    "@type" "WebSite"
+    "name" $home.Title
+    "alternateName" (slice .Site.Title "Content Style Guide")
+    "url" $home.Permalink
+    "inLanguage" "ar"
+  -}}
+{{- else if .IsPage -}}
+  {{- $data = dict
+    "@context" "https://schema.org"
+    "@type" "BreadcrumbList"
+    "itemListElement" (slice
+      (dict "@type" "ListItem" "position" 1 "name" $home.Title "item" $home.Permalink)
+      (dict "@type" "ListItem" "position" 2 "name" (partial "docs/title" .) "item" .Permalink)
+    )
+  -}}
+{{- end -}}
+{{- with $data -}}
+<script type="application/ld+json">{{ . | jsonify | safeJS }}</script>
+{{- end -}}
