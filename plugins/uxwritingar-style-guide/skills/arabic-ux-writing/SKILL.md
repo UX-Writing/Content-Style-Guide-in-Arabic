@@ -17,7 +17,7 @@ description: Write or review Arabic interface copy (UX writing / microcopy) for 
 | [references/error-messages.md](references/error-messages.md) | رسائل الخطأ بالتفصيل، مع أمثلة لمواقف شائعة |
 | [references/style-and-mechanics.md](references/style-and-mechanics.md) | الأرقام والتواريخ والوقت والعملات والوحدات وعلامات الترقيم واللغة الشاملة |
 | [references/accessibility.md](references/accessibility.md) | النص البديل وتسميات الحقول وكتابة محتوى يصل إليه الجميع |
-| [references/word-list.md](references/word-list.md) | الكلمات المعتمدة وبدائلها |
+| [references/word-list.md](references/word-list.md) | الكلمات المعتمدة وبدائلها، ومسرد عربي إنجليزي لمصطلحات الواجهات |
 | [references/references.md](references/references.md) | المصادر التي بُني عليها الدليل |
 
 الأمثلة في الدليل مبنية على منتج تخيلي اسمه Foreword لتبادل اقتراحات الكتب. طبّق القاعدة على منتجك، ولا تنسخ المثال حرفيًا.
@@ -177,13 +177,15 @@ description: Write or review Arabic interface copy (UX writing / microcopy) for 
 | إغلاق | إلغاء | النوافذ والرسائل. «إلغاء» تبقى للتراجع عن إجراء |
 | تم | رجوع، غير مهتم | إلا في تأكيد إلغاء الحساب: «غير مهتم» |
 | اختيار | تحديد، تبديل | اختيار عنصر من قائمة |
-| تحرير | إدارة | |
+| تحرير | إدارة | للنصوص. وللصور استخدم «تعديل» |
 | تبديل | تحويل | مفاتيح التشغيل والإيقاف (Toggle) |
 | عرض | رؤية | |
 | تحتاج | يجب | |
-| تصدير | تنزيل | |
+| تصدير | تنزيل | إخراج البيانات بصيغة أخرى. «تنزيل» تبقى لحفظ ملف جاهز على الجهاز |
 | مشاركة | إحالة | |
 | تسلسل | تشغيل | |
+
+لبقية المصطلحات، مثل أسماء العناصر والحسابات والدفع والحالات، أو عند الترجمة من الإنجليزية، ارجع إلى «مسرد مصطلحات الواجهات» في `references/word-list.md`.
 
 ## قائمة الفحص قبل التسليم
 

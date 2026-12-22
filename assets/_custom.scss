@@ -214,6 +214,18 @@ table tr th {
   font-weight: 700;
 }
 
+/* الجداول على الموبايل: خلايا أصغر حتى تتسع الشاشة لأعمدة المسرد الأربعة */
+@media screen and (max-width: 40rem) {
+  table {
+    font-size: 0.8125rem;
+  }
+
+  .markdown table tr th,
+  .markdown table tr td {
+    padding: 8px;
+  }
+}
+
 /* صور و iframe */
 iframe {
   margin-bottom: 16px;
