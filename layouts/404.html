@@ -1,0 +1,25 @@
+{{- /*
+  "Page not found", in the guide's own design (menu, search and footer come
+  from the theme's baseof.html). Hugo writes it to /404.html, and Apache shows
+  it for any missing address: see deploy/csg-apache-setup.sh and DEPLOY.md.
+  It can appear at any path, so links must start with "/" (RelPermalink).
+*/ -}}
+{{ define "main" }}
+  <article class="markdown book-article csg-not-found">
+    <h1>{{ partial "docs/title" . }}</h1>
+    <p>ربما تغيّر رابط الصفحة، أو حُذفت، أو في الرابط خطأ إملائي.</p>
+    <p><a class="csg-button" href="{{ .Site.Home.RelPermalink }}">الانتقال إلى الصفحة الرئيسية</a></p>
+
+    <h2>صفحات الدليل</h2>
+    <p>اختر الموضوع الذي تبحث عنه، أو استخدم البحث في القائمة.</p>
+    <ul class="csg-page-links">
+      {{- range where (where .Site.RegularPages "Section" .Site.Params.BookSection) "Params.bookHidden" "ne" true }}
+      <li><a href="{{ .RelPermalink }}">{{ partial "docs/title" . }}</a></li>
+      {{- end }}
+    </ul>
+
+    {{- with .Site.Params.BookRepo }}
+    <p>هل وصلت إلى هنا من رابط داخل الدليل؟ <a href="{{ . }}/issues/new?template=site-bug.yml" target="_blank" rel="noopener">أبلغنا عن الرابط على GitHub</a></p>
+    {{- end }}
+  </article>
+{{ end }}

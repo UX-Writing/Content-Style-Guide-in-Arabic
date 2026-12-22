@@ -1,0 +1,6 @@
+{{- /* Copy of hugo-book's partial; the 404 page has no table of contents */ -}}
+{{- return and
+  (ne .Kind "404")
+  (not (eq .Params.bookToC false))
+  (not (eq .Site.Params.BookToC false))
+-}}
