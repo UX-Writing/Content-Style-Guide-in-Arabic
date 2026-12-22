@@ -1,0 +1,15 @@
+{{- /*
+  Text to copy (``` blocks in Markdown): the text and a copy button in one box.
+  The button works through assets/copy-code.js and stays hidden without it.
+  dir="auto": English commands read left to right, Arabic text right to left.
+*/ -}}
+{{- .Page.Store.Set "hasCopyCode" true -}}
+<div class="csg-copy">
+  <pre dir="auto" tabindex="0"><code>{{ .Inner }}</code></pre>
+  <button type="button" class="csg-copy-button" title="نسخ النص" aria-label="نسخ النص" hidden>
+    <svg class="csg-copy-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2h9a1 1 0 0 1 1 1v1"/></svg>
+    <svg class="csg-copy-done" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
+  </button>
+  <span class="csg-copy-status" role="status"></span>
+</div>
+{{- /**/ -}}

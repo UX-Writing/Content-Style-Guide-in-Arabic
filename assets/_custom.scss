@@ -628,7 +628,9 @@ a.csg-award:focus-visible {
 
 /* صفحة 404: زر الصفحة الرئيسية وروابط صفحات الدليل (layouts/404.html) */
 .csg-not-found {
-  a.csg-button {
+  /* :visited هنا ضرورية: قالب hugo-book يلوّن الروابط المُزارة بلون خلفية الزر نفسه */
+  a.csg-button[href],
+  a.csg-button[href]:visited {
     display: inline-block;
     padding: 0.6rem 1.25rem;
     border-radius: var(--csg-radius);
@@ -637,14 +639,14 @@ a.csg-award:focus-visible {
     text-decoration: none;
   }
 
-  a.csg-button:hover,
-  a.csg-button:focus-visible {
+  a.csg-button[href]:hover,
+  a.csg-button[href]:focus-visible {
     background: var(--csg-color-primary-dark);
   }
 
   .csg-page-links {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(#{"min(14rem, 100%)"}, 1fr));
     gap: 0.75rem;
     padding: 0;
     margin-bottom: 24px;
@@ -669,4 +671,123 @@ a.csg-award:focus-visible {
     border-color: var(--csg-color-primary);
     background: var(--csg-color-primary-tint);
   }
+}
+
+/* مربعات النص الجاهز للنسخ، وزر النسخ داخلها (layouts/_markup/render-codeblock.html) */
+.markdown .csg-copy {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin: 0.75rem 0 1rem;
+  border: 1px solid var(--csg-color-border);
+  border-radius: var(--csg-radius);
+  background: var(--csg-color-surface);
+
+  pre {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    padding: 0.875rem 1rem;
+    border: 0;
+    border-radius: var(--csg-radius);
+    background: none;
+    text-align: start;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
+  code {
+    padding: 0;
+    background: none;
+    direction: inherit;
+    unicode-bidi: normal;
+    font-size: 0.9rem;
+    line-height: 1.65;
+  }
+
+  /* النص العربي بخط الدليل، والأوامر الإنجليزية بخط الأكواد */
+  pre:dir(rtl) code {
+    font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+    font-size: 1rem;
+  }
+
+  .csg-copy-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin: 0.25rem;
+    border: 0;
+    border-radius: 8px;
+    background: none;
+    color: var(--csg-color-primary);
+    cursor: pointer;
+  }
+
+  .csg-copy-button[hidden] {
+    display: none;
+  }
+
+  .csg-copy-button:hover {
+    background: var(--csg-color-primary-tint);
+    color: var(--csg-color-primary-dark);
+  }
+
+  .csg-copy-button:focus-visible {
+    outline: 2px solid var(--csg-color-primary);
+    outline-offset: -2px;
+  }
+
+  svg {
+    width: 1.25rem;
+    height: 1.25rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .csg-copy-done,
+  &.csg-copied .csg-copy-icon {
+    display: none;
+  }
+
+  &.csg-copied .csg-copy-done {
+    display: block;
+  }
+
+  &.csg-copied .csg-copy-button {
+    color: var(--csg-color-usage-yes);
+  }
+
+  .csg-copy-status {
+    flex-basis: 100%;
+    padding: 0 1rem 0.75rem;
+    color: var(--csg-color-text);
+    font-size: 0.875rem;
+  }
+
+  .csg-copy-status:empty {
+    padding: 0;
+  }
+
+  /* «تم النسخ» تلميح فوق الزر، حتى لا يتحرك محتوى الصفحة */
+  &.csg-copied .csg-copy-status {
+    position: absolute;
+    bottom: calc(100% - 0.25rem);
+    inset-inline-end: 0.25rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 8px;
+    background: var(--csg-color-usage-yes);
+    color: #ffffff;
+    font-weight: 600;
+  }
+}
+
+/* يحدد القالب أقل عرض للصفحة بـ 20rem، فتخرج عن الشاشات الضيقة وعند تكبير الخط */
+:root {
+  --body-min-width: 0;
 }
