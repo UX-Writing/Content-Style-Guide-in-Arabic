@@ -55,6 +55,21 @@ cd /home/uxwriting/domains/csg.uxwritingar.com/public_html/public
 sed -i '/# BEGIN csg-cache/,/# END csg-cache/d' .htaccess
 ```
 
+## التحويل الدائم وصفحة 404 (مرة واحدة)
+
+يضبط السكربت [`deploy/csg-apache-setup.sh`](deploy/csg-apache-setup.sh) أمرين في إعدادات Apache:
+
+- **التحويل من http إلى https:** يجعله دائمًا (301) بدلًا من مؤقت (302)، ولا يغيّر إلا قواعد هذا الموقع.
+- **صفحة 404:** يعرض صفحة الدليل `/404.html` عند فتح رابط غير موجود، بدلًا من صفحة Apache الافتراضية.
+
+افتح **Tools ← Terminal** في Webmin، والصق الكود التالي واضغط Enter. يمكن تشغيله أكثر من مرة:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/UX-Writing/Content-Style-Guide-in-Arabic/main/deploy/csg-apache-setup.sh -o /root/csg-apache-setup.sh && bash /root/csg-apache-setup.sh
+```
+
+يجب أن يظهر في النهاية سطران يبدآن بالعلامة ✅. يحفظ السكربت نسخة احتياطية من كل ملف قبل تعديله، ويعيدها تلقائيًا إذا رفض Apache الإعدادات الجديدة أو توقفت الصفحة الرئيسية عن العمل.
+
 ## متابعة النشر
 
 - **في GitHub:** افتح تبويب **Actions ← Deploy**. العلامة ✅ تعني أن الموقع بُني ووُضع في الفرع `site`.

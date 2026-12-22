@@ -1,3 +1,7 @@
+{{- /* The 404 page also has its own address (/404.html): keep it out of search results */ -}}
+{{- if eq .Kind "404" }}
+<meta name="robots" content="noindex">
+{{- end }}
 {{- /*
   Social share tags, added after Hugo's built-in Open Graph tags.
   The share image comes from params.images in hugo.toml

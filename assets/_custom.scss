@@ -613,3 +613,48 @@ a.csg-award:focus-visible {
     padding-top: 4rem;
   }
 }
+
+/* صفحة 404: زر الصفحة الرئيسية وروابط صفحات الدليل (layouts/404.html) */
+.csg-not-found {
+  a.csg-button {
+    display: inline-block;
+    padding: 0.6rem 1.25rem;
+    border-radius: var(--csg-radius);
+    background: var(--csg-color-primary);
+    color: #ffffff;
+    text-decoration: none;
+  }
+
+  a.csg-button:hover,
+  a.csg-button:focus-visible {
+    background: var(--csg-color-primary-dark);
+  }
+
+  .csg-page-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+    gap: 0.75rem;
+    padding: 0;
+    margin-bottom: 24px;
+    list-style: none;
+  }
+
+  .csg-page-links li {
+    margin: 0;
+  }
+
+  .csg-page-links a {
+    display: block;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--csg-color-border);
+    border-radius: var(--csg-radius);
+    background: var(--csg-color-surface);
+    text-decoration: none;
+  }
+
+  .csg-page-links a:hover,
+  .csg-page-links a:focus-visible {
+    border-color: var(--csg-color-primary);
+    background: var(--csg-color-primary-tint);
+  }
+}

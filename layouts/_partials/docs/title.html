@@ -1,0 +1,19 @@
+{{- /*
+  Copy of hugo-book's partial, plus an Arabic title for the 404 page
+  (Hugo's own title for it is "404 Page not found").
+*/ -}}
+{{ $title := "" }}
+
+{{ if eq .Kind "404" }}
+  {{ $title = "الصفحة غير موجودة" }}
+{{ else if .LinkTitle }}
+  {{ $title = .LinkTitle }}
+{{ else if .Title }}
+  {{ $title = .Title }}
+{{ else if and .IsSection .File }}
+  {{ $title = path.Base .File.Dir | humanize | title }}
+{{ else if and .IsPage .File }}
+  {{ $title = .File.BaseFileName | humanize | title }}
+{{ end }}
+
+{{ return $title }}
