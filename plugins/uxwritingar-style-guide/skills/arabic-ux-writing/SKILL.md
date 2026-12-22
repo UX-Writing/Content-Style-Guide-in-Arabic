@@ -14,6 +14,7 @@ description: Write or review Arabic interface copy (UX writing / microcopy) for 
 | [references/overview.md](references/overview.md) | نظرة عامة على الدليل وطريقة استخدامه |
 | [references/voice-and-tone.md](references/voice-and-tone.md) | اختيار النبرة في المواقف الإيجابية والمحايدة والسلبية |
 | [references/actionable-language.md](references/actionable-language.md) | الأزرار والروابط والعناوين ورسائل الخطأ والتأكيد والنجاح والحالات الفارغة والنصوص المؤقتة |
+| [references/error-messages.md](references/error-messages.md) | رسائل الخطأ بالتفصيل، مع أمثلة لمواقف شائعة |
 | [references/style-and-mechanics.md](references/style-and-mechanics.md) | الأرقام والتواريخ والوقت والعملات والوحدات وعلامات الترقيم واللغة الشاملة |
 | [references/accessibility.md](references/accessibility.md) | النص البديل وتسميات الحقول وكتابة محتوى يصل إليه الجميع |
 | [references/word-list.md](references/word-list.md) | الكلمات المعتمدة وبدائلها |
@@ -81,7 +82,7 @@ description: Write or review Arabic interface copy (UX writing / microcopy) for 
 الأهداف: توضيح المشكلة ببساطة، وتقديم حل فوري، وتحويل التأخير إلى تجربة مفيدة.
 
 - أسلوب حواري، ونبرة رسمية لطيفة، وقل ما المطلوب. ✅ `ينبغي أن يتكوّن الرمز البريدي من 6 أرقام` ❌ `الرمز البريدي غير صالح`
-- لا تستخدم كلمتي «خطأ» أو «فشل». ✅ `عذرًا، لم يتم حفظ التغييرات. هل تريد المحاولة مرة أخرى؟` ❌ `فشل حفظ التغييرات.`
+- لا تستخدم كلمتي «خطأ» أو «فشل». ✅ `عذرًا، تعذر علينا حفظ التغييرات. هل تريد المحاولة مرة أخرى؟` ❌ `فشل حفظ التغييرات.`
 - لا تحمّل المستخدم المسؤولية. ✅ `عنوان البريد الإلكتروني غير صحيح.` ❌ `عنوان البريد الإلكتروني الذي أدخلته خاطئ.`
 
 ### رسائل التأكيد
