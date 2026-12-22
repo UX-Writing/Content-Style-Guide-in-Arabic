@@ -1,5 +1,5 @@
 ---
-title: "مسرد مصطلحات الواجهات بالعربية والإنجليزية"
+title: "قوائم الكلمات"
 ---
 
 <!-- Generated from the guide page word-list. Do not edit by hand. -->
