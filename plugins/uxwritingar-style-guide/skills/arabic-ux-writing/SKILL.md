@@ -14,6 +14,7 @@ description: Write or review Arabic interface copy (UX writing / microcopy) for 
 | [references/overview.md](references/overview.md) | نظرة عامة على الدليل وطريقة استخدامه |
 | [references/voice-and-tone.md](references/voice-and-tone.md) | اختيار النبرة في المواقف الإيجابية والمحايدة والسلبية |
 | [references/actionable-language.md](references/actionable-language.md) | الأزرار والروابط والعناوين ورسائل الخطأ والتأكيد والنجاح والحالات الفارغة والنصوص المؤقتة |
+| [references/error-messages.md](references/error-messages.md) | رسائل الخطأ بالتفصيل، مع أمثلة لمواقف شائعة |
 | [references/style-and-mechanics.md](references/style-and-mechanics.md) | الأرقام والتواريخ والوقت والعملات والوحدات وعلامات الترقيم واللغة الشاملة |
 | [references/accessibility.md](references/accessibility.md) | النص البديل وتسميات الحقول وكتابة محتوى يصل إليه الجميع |
 | [references/word-list.md](references/word-list.md) | الكلمات المعتمدة وبدائلها |
