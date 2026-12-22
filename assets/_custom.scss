@@ -628,7 +628,9 @@ a.csg-award:focus-visible {
 
 /* صفحة 404: زر الصفحة الرئيسية وروابط صفحات الدليل (layouts/404.html) */
 .csg-not-found {
-  a.csg-button {
+  /* :visited هنا ضرورية: قالب hugo-book يلوّن الروابط المُزارة بلون خلفية الزر نفسه */
+  a.csg-button[href],
+  a.csg-button[href]:visited {
     display: inline-block;
     padding: 0.6rem 1.25rem;
     border-radius: var(--csg-radius);
@@ -637,8 +639,8 @@ a.csg-award:focus-visible {
     text-decoration: none;
   }
 
-  a.csg-button:hover,
-  a.csg-button:focus-visible {
+  a.csg-button[href]:hover,
+  a.csg-button[href]:focus-visible {
     background: var(--csg-color-primary-dark);
   }
 
