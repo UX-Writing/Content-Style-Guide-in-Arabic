@@ -646,7 +646,7 @@ a.csg-award:focus-visible {
 
   .csg-page-links {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(#{"min(14rem, 100%)"}, 1fr));
     gap: 0.75rem;
     padding: 0;
     margin-bottom: 24px;
@@ -785,4 +785,9 @@ a.csg-award:focus-visible {
     color: #ffffff;
     font-weight: 600;
   }
+}
+
+/* يحدد القالب أقل عرض للصفحة بـ 20rem، فتخرج عن الشاشات الضيقة وعند تكبير الخط */
+:root {
+  --body-min-width: 0;
 }
