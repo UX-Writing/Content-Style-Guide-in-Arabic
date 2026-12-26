@@ -33,7 +33,7 @@ The plugin contains Markdown files only. It runs no scripts, hooks or servers, s
 
 ## Source and license
 
-The guide is maintained at [UX-Writing/Content-Style-Guide-in-Arabic](https://github.com/UX-Writing/Content-Style-Guide-in-Arabic) and is based on the [Product Language Framework](https://github.com/quinnkeast/product-language-framework). It is released under the MIT license, see [LICENSE](LICENSE).
+The guide is maintained at [UX-Writing/Content-Style-Guide-in-Arabic](https://github.com/UX-Writing/Content-Style-Guide-in-Arabic) and is based on the [Product Language Framework](https://github.com/quinnkeast/product-language-framework). Copyright © 2022–2026 UX Writing بالعربية, released under the MIT license, see [LICENSE](LICENSE). Notices for the work it builds on are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 ---
 

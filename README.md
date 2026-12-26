@@ -114,6 +114,8 @@ hugo --gc --minify
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.md)
 
+© 2022–2026 UX Writing بالعربية. الدليل متاح بموجب [رخصة MIT](LICENSE.md)، وإشعارات المشاريع التي بُني عليها في [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
 ## التواصل
 
 لأي ملاحظات راسلنا على info[at]uxwritingar[dot]com.
