@@ -1,7 +1,7 @@
 {
   "name": "uxwritingar-style-guide",
   "displayName": "Arabic Content Style Guide",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Paste Arabic buttons, error messages or a whole screen and get each issue with a suggested rewrite, or describe a screen and get copy that is ready to use. Follows the open-source Arabic Content Style Guide. اكتب نصوص الواجهات العربية وراجعها حسب دليل أسلوب كتابة المحتوى بالعربية.",
   "author": {
     "name": "UX Writing Arabic",
@@ -10,6 +10,5 @@
   "homepage": "https://csg.uxwritingar.com",
   "repository": "https://github.com/UX-Writing/Content-Style-Guide-in-Arabic",
   "license": "MIT",
-  "icon": ".claude-plugin/icon.png",
   "keywords": ["arabic", "ux-writing", "microcopy", "content-design", "style-guide", "rtl"]
 }
