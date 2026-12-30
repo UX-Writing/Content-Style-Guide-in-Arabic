@@ -1,6 +1,6 @@
 ---
 name: arabic-ux-writing
-description: Write or review Arabic interface copy (UX writing / microcopy) for websites, mobile apps and dashboards using the open-source Arabic Content Style Guide. Use for Arabic buttons, links, headings, error, confirmation and success messages, empty states, placeholders, helper text, numbers, dates and times, and word choice.
+description: Write or review Arabic interface copy (UX writing / microcopy) with the open-source Arabic Content Style Guide. Use when the user asks for Arabic text for a button, link, heading, form field, error, confirmation or success message, empty state, notification or whole screen; pastes Arabic interface text to check or improve; builds or edits a website, app or dashboard with an Arabic interface; adds Arabic strings to code or translation files; or translates interface text into Arabic. Also use for Arabic numbers, dates, times and term choice in an interface, and for requests such as «اكتب رسالة خطأ», «راجع نصوص الشاشة», «ترجم نصوص التطبيق» or «ما الأفضل على الزر». Not for articles, letters or other long-form Arabic.
 ---
 
 # كتابة نصوص الواجهات بالعربية
@@ -29,6 +29,12 @@ description: Write or review Arabic interface copy (UX writing / microcopy) for 
 3. اكتب النص حسب قواعد العنصر أدناه.
 4. راجعه بقائمة الفحص في آخر الملف، واستبدل أي كلمة واردة في «قائمة الكلمات».
 5. عند المراجعة، اذكر القاعدة التي خالفها النص الأصلي، ثم اقترح البديل.
+
+## النصوص داخل الكود وملفات الترجمة
+
+- عدّل النص العربي الظاهر للمستخدم فقط. لا تغيّر أسماء المفاتيح ولا المتغيرات ولا الوسوم داخل النص، مثل `{name}` و`%s`.
+- عند الترجمة من الإنجليزية، اكتب ما يؤديه النص في الواجهة ولا تترجمه حرفيًا، واستخدم المصطلح نفسه للعنصر نفسه في الملف كله.
+- إذا طلب المستخدم مراجعة ملف، فاعرض الملاحظات أولًا، ثم اعرض عليه تطبيق الصياغات المقترحة في الملف.
 
 ## الصوت والنبرة
 

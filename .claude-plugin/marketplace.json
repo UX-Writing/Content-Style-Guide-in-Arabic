@@ -10,7 +10,7 @@
     {
       "name": "uxwritingar-style-guide",
       "source": "./plugins/uxwritingar-style-guide",
-      "description": "Write and review Arabic interface copy with the Arabic Content Style Guide."
+      "description": "Paste Arabic buttons, error messages or a whole screen and get each issue with a suggested rewrite, or describe a screen and get copy that is ready to use. Follows the open-source Arabic Content Style Guide. اكتب نصوص الواجهات العربية وراجعها حسب دليل أسلوب كتابة المحتوى بالعربية."
     }
   ]
 }
