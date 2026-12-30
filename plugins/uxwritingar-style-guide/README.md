@@ -10,12 +10,11 @@ Copy one of these into a new conversation. You don't need any text of your own.
 
 **1. Review copy that has problems**
 
-```
-راجع نصوص هذه الواجهة حسب دليل أسلوب كتابة المحتوى بالعربية:
-رسالة خطأ: فشل حفظ التغييرات.
-رسالة تأكيد: تجاهل؟ الأزرار: نعم / لا
-رسالة الدفع: لقد أدخلت بطاقة مرفوضة
-```
+> راجع نصوص هذه الواجهة حسب دليل أسلوب كتابة المحتوى بالعربية:
+>
+> - رسالة خطأ: فشل حفظ التغييرات.
+> - رسالة تأكيد: تجاهل؟ الأزرار: نعم / لا
+> - رسالة الدفع: لقد أدخلت بطاقة مرفوضة
 
 The guide leads to rewrites like these; the exact wording can vary:
 
@@ -27,15 +26,11 @@ The guide leads to rewrites like these; the exact wording can vary:
 
 **2. Write a new message**
 
-```
-اكتب رسالة تأكيد عربية قبل حذف الحساب نهائيًا، مع نص الزرين.
-```
+> اكتب رسالة تأكيد عربية قبل حذف الحساب نهائيًا، مع نص الزرين.
 
 **3. Translate interface text**
 
-```
-Translate these labels into Arabic for a shopping app: Sign in, Forgot password?, Add to cart, Your cart is empty.
-```
+> Translate these labels into Arabic for a shopping app: Sign in, Forgot password?, Add to cart, Your cart is empty.
 
 ## When to use it
 
@@ -46,9 +41,7 @@ Translate these labels into Arabic for a shopping app: Sign in, Forgot password?
 
 Claude can use the guide on its own when your request is about Arabic interface copy. To make this more consistent in ongoing work, add this sentence to your project's instructions:
 
-```
-Use the arabic-ux-writing skill whenever you write or edit Arabic interface text.
-```
+> Use the arabic-ux-writing skill whenever you write or edit Arabic interface text.
 
 ## Commands
 
@@ -57,7 +50,7 @@ Type `/` in the message box, then the command's name, and select it from the men
 - `review-arabic`: paste Arabic copy after the command. Claude lists each issue with the guide rule it breaks and a suggested rewrite, then gives the full corrected text.
 - `write-arabic`: describe the element or screen you need. Claude writes the copy, offers alternatives for the main element and explains the rules it followed.
 
-In Cowork and Claude Code you can also type the full name, such as `/uxwritingar-style-guide:review-arabic`. Run either command with nothing after it to get an example to try.
+Run either command with nothing after it to get an example to try.
 
 ## What the guide covers
 
@@ -96,9 +89,7 @@ The guide is maintained at [UX-Writing/Content-Style-Guide-in-Arabic](https://gi
 
 يستطيع Claude استخدام الدليل من تلقاء نفسه عندما يخص طلبك نصوص واجهة عربية. ولنتيجة أكثر ثباتًا في عمل مستمر، أضف هذه الجملة إلى تعليمات مشروعك:
 
-```
-استخدم مهارة arabic-ux-writing كلما كتبت نص واجهة بالعربية أو عدّلته.
-```
+> استخدم مهارة arabic-ux-writing كلما كتبت نص واجهة بالعربية أو عدّلته.
 
 ### الأوامر
 
@@ -107,6 +98,6 @@ The guide is maintained at [UX-Writing/Content-Style-Guide-in-Arabic](https://gi
 - `review-arabic`: الصق النص العربي بعد الأمر، فيعرض Claude الملاحظات مع القاعدة التي خالفها كل عنصر والصياغة المقترحة، ثم النص كاملًا بعد التعديل.
 - `write-arabic`: صف العنصر أو الشاشة التي تحتاجها، فيكتب Claude النص حسب قواعد الدليل، مع بدائل وسبب الاختيار.
 
-في Cowork وClaude Code يمكنك أيضًا كتابة الاسم الكامل، مثل `/uxwritingar-style-guide:review-arabic`. وإذا أرسلت الأمر وحده، عرض عليك Claude مثالًا لتجربته.
+إذا أرسلت الأمر وحده، عرض عليك Claude مثالًا لتجربته.
 
 صفحات الدليل كاملة موجودة داخل الإضافة، ولا تشغّل الإضافة أي برامج ولا ترسل أي بيانات.

@@ -38,3 +38,6 @@ jobs:
 
       - name: Check the Claude plugin's copy of the guide is up to date
         run: ./scripts/sync-plugin-references.sh --check
+
+      - name: Check the Claude plugin against the directory update rules
+        run: ./scripts/check-plugin-directory-rules.sh
