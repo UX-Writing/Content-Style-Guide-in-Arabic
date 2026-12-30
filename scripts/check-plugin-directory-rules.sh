@@ -10,7 +10,7 @@ cd "$(dirname "$0")/.."
 
 PLUGIN="plugins/uxwritingar-style-guide"
 ICON="$PLUGIN/.claude-plugin/icon.png"
-ICON_SHA256="d733fae02ffe036492b90a4cff0f23bbd646def41b0207b9a6a781e463993d05"
+ICON_SHA256="6c0ab6f00c5cc4d8271dda0b572f43bbbd485ffe09d634571578529df5307771"
 KNOWN_URLS="https://csg.uxwritingar.com
 https://github.com/UX-Writing/Content-Style-Guide-in-Arabic
 https://github.com/quinnkeast/product-language-framework"
