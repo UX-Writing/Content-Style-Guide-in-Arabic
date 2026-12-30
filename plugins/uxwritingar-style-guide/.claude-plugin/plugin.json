@@ -1,8 +1,8 @@
 {
   "name": "uxwritingar-style-guide",
   "displayName": "Arabic Content Style Guide",
-  "version": "1.3.3",
-  "description": "Write and review Arabic interface copy (UX writing and microcopy) with the open-source Arabic Content Style Guide: voice and tone, buttons, error and confirmation messages, numbers, dates, accessibility and word choice.",
+  "version": "1.4.0",
+  "description": "Paste Arabic buttons, error messages or a whole screen and get each issue with a suggested rewrite, or describe a screen and get copy that is ready to use. Follows the open-source Arabic Content Style Guide. اكتب نصوص الواجهات العربية وراجعها حسب دليل أسلوب كتابة المحتوى بالعربية.",
   "author": {
     "name": "UX Writing Arabic",
     "url": "https://csg.uxwritingar.com"
